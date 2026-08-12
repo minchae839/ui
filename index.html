@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>button & Input</title>
+  <link rel="stylesheet" as="style" crossorigin
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="app">
+
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark"></div>
+        <div>
+          <div class="brand-text">button & Input</div>
+
+        </div>
+      </div>
+
+      <div class="nav-group-label">button & Input</div>
+      <nav id="sidenav">
+        <a class="nav-link" href="#button" data-target="button"><span class="nav-dot"></span>Button</a>
+        <a class="nav-link" href="#input" data-target="input"><span class="nav-dot"></span>Input</a>
+        
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="page-header">
+        <!-- <div class="eyebrow">// design system</div> -->
+        <h1 class="page-title">button & Input</h1>
+
+      </div>
+
+      <!-- ================= BUTTON ================= -->
+      <section class="component" id="button">
+        <div class="component-head">
+          <div class="component-title">Button</div>
+        </div>
+
+        <div class="card" data-block="btn">
+          <div class="preview-panel active" data-panel="preview">
+            <!-- btn -->
+            <button class="btn btn-main" type="button">main Btn</button>
+            <button class="btn btn-second" type="button">secondary Btn</button>
+            <button class="btn btn-disabled" disabled type="button">disabled Btn</button>
+          </div>
+
+        </div>
+        <p>마우스를 대면 호버가 됩니다</p>
+
+
+      </section>
+
+      <!-- ================= INPUT ================= -->
+      <section class="component" id="input">
+        <div class="component-head">
+          <div class="component-title">Input</div>
+        </div>
+        <div class="card">
+          <input class="input text" type="text" placeholder="입력하세요">
+          <div class="flex">
+            <input class="input error" type="text" placeholder="입력하세요" value="뛣">
+            <small class="warn">잘못 입력하셨습니다.</small>
+          </div>
+          <input class="input text" type="text" placeholder="홍길동" disabled>
+        </div>
+      </section>
+
+   
